@@ -15,7 +15,7 @@
 print("Hello,world")
 ```
 
-[нажми на 67](https://www.youtube.com/watch?v=zlIDRj6LmE8)
+[нажми на 67](hhtps://github.com/rootpolzovatel/TestRepository)
 
 ![img_1](https://i.ytimg.com/vi/yo5CILhgvT4/maxresdefault.jpg)
 
