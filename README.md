@@ -18,3 +18,7 @@ print("Hello,world")
 [нажми на 67](https://www.youtube.com/watch?v=zlIDRj6LmE8)
 
 ![img_1](https://i.ytimg.com/vi/yo5CILhgvT4/maxresdefault.jpg)
+
+# заголовок 1 [нажми на 67](https://www.youtube.com/watch?v=zlIDRj6LmE8)
+## заголовок 2 [нажми на 67](https://www.youtube.com/watch?v=zlIDRj6LmE8)
+### заголовок 3 [нажми на 67](https://www.youtube.com/watch?v=zlIDRj6LmE8)
